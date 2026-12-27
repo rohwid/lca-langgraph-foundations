@@ -1,0 +1,17 @@
+## Module 2 Contents
+
++ [State Schema](./state-schema.ipynb): Define the State Schema to handle the data flow (e.g. TypedDict, Dataclass, Pydantic).
++ [State Reducer](./state-reducers.ipynb): Explanation of the Reducer like this list.
+  - `add` method.
+  - Custom Reducer.
+  - Reduce message maually with `add_messages`.
+  - Reduce and manage message automatically with the `MessagesState`.
+  - Remove the message with RemoveMessage.
++ [Multiple Schema](./multiple-schemas.ipynb): Working with Multiple Schemas and define the Input and the Output schema.
++ [Trim Filter Messages](./trim-filter-messages.ipynb): Here are methods to manage the message.
+  - Reducer.
+  - Filtering message or select some message only.
+  - Trim the message with specific amount of token.
++ [Chatbot Summarization](./chatbot-summarization.ipynb): Apply the memory to the chatbot and summarize the message when the number of message meet the filter requirements.
++ [Chatbot External Memory](./chatbot-external-memory.ipynb): Same with the [chatbot-summarization](./chatbot-summarization.ipynb) but use external database as memory.
++ [Studio](./studio): Run LangGraph app in developer mode with LangGraph Studio. 
