@@ -1,0 +1,29 @@
+[project]
+name = "lca-langgraph-foundations"
+version = "0.1.0"
+description = "LangChain Academy - Introduction to LangGraph"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiohttp>=3.13.4",
+    "cryptography>=46.0.7",
+    "ipykernel",
+    "langchain-community",
+    "langchain-core>=1.5.3",
+    "langchain-openai>=1.4.1",
+    "langchain-tavily",
+    "langchain-text-splitters>=1.1.2",
+    "langgraph",
+    "langgraph-checkpoint-sqlite",
+    "langgraph-cli[inmem]",
+    "langgraph-prebuilt",
+    "langgraph-sdk",
+    "langsmith>=0.7.31",
+    "notebook",
+    "pygments>=2.20.0",
+    "trustcall",
+    "wikipedia",
+]
+
+[tool.uv]
+package = false

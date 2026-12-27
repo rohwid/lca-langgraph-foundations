@@ -11,9 +11,15 @@ In each module folder, you'll see a set of notebooks. A link to the LangChain Ac
 
 ### Python version
 
-Make sure you're using Python version 3.11, 3.12, or 3.13.
+This project uses Python 3.12 managed by [`uv`](https://docs.astral.sh/uv/getting-started/installation/) (pinned in `.python-version` and `pyproject.toml`).
+
+Install `uv` if you don't already have it:
 ```
-python3 --version
+# Mac/Linux/WSL
+curl -LsSf https://astral.sh/uv/install.sh | sh
+
+# Windows PowerShell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 ```
 
 ### Clone repo
@@ -24,24 +30,26 @@ $ cd langchain-academy
 Or, if you prefer, you can download a zip file [here](https://github.com/langchain-ai/langchain-academy/archive/refs/heads/main.zip).
 
 ### Create an environment and install dependencies
+
+`uv sync` will automatically use or download Python 3.12, create a `.venv` virtual environment, and install all dependencies from `pyproject.toml` and `uv.lock`.
+
+```
+$ uv sync
+```
+
+If you prefer to activate the virtual environment manually instead of prefixing commands with `uv run`:
 #### Mac/Linux/WSL
 ```
-$ python3 -m venv lc-academy-env
-$ source lc-academy-env/bin/activate
-$ pip install -r requirements.txt
+$ source .venv/bin/activate
 ```
 #### Windows Powershell
 ```
-PS> python3 -m venv lc-academy-env
-PS> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
-PS> .\lc-academy-env\Scripts\Activate.ps1
-PS> pip install -r requirements.txt
+PS> .\.venv\Scripts\Activate.ps1
 ```
 
 ### Running notebooks
-If you don't have Jupyter set up, follow the installation instructions [here](https://jupyter.org/install).
 ```
-$ jupyter notebook
+$ uv run jupyter notebook
 ```
 
 ### Setting up env variables
@@ -63,9 +71,9 @@ PS> $env:API_ENV_VAR = "your-api-key-here"
 
 Direct OpenAI access remains the default. If your organization uses
 [LangSmith LLM Gateway](https://docs.langchain.com/langsmith/llm-gateway-direct-model-access),
-you can route the course's `ChatOpenAI` calls through it instead. Install the
-requirements above, which require `langchain-openai>=1.4.1` and
-`langchain-core>=1.5.3`, and configure an OpenAI provider secret and model access
+you can route the course's `ChatOpenAI` calls through it instead. Run `uv sync`
+above, which installs `langchain-openai>=1.4.1` and `langchain-core>=1.5.3`
+from `pyproject.toml`, and configure an OpenAI provider secret and model access
 in your LangSmith workspace.
 
 Before starting Jupyter, set these variables in the terminal that launches it:
@@ -99,7 +107,7 @@ set the variables in a notebook cell before constructing the model.
 
 For local Studio, configure the optional gateway entries in each module's
 `studio/.env` instead of supplying an OpenAI key. Module 4 uses the root
-requirements; the other Studio and deployment requirements include the same
+`pyproject.toml` dependencies; the other Studio and deployment requirements include the same
 integration minimum. The copy commands below are a direct-provider example and
 do not populate gateway settings. Remote deployments in Module 6 need their own
 runtime environment settings; exporting a local flag does not configure the server.
@@ -128,11 +136,11 @@ It's easy to sign up and offers a very generous free tier. Some lessons (in Modu
 * Studio is a custom IDE for viewing and testing agents.
 * Studio can be run locally and opened in your browser on Mac, Windows, and Linux.
 * See documentation [here](https://docs.langchain.com/langsmith/studio#local-development-server) on the local Studio development server. 
-* Graphs for LangGraph Studio are in the `module-x/studio/` folders for module 1-5.
-* To start the local development server, make sure your virtual environment is active and run the following command in your terminal in the `/studio` directory in each module:
+* Graphs for LangGraph Studio are in the `module-n/studio/` folders for module 1-5.
+* To start the local development server, run the following command in your terminal in the `/studio` directory in each module:
 
 ```
-langgraph dev
+uv run langgraph dev
 ```
 
 You should see the following output:
