@@ -8,4 +8,4 @@
 + [Router](./router.ipynb): Add router with build-in function to decide the next branch, which is `Tools` or `END`.
 + [Agent](./agent.ipynb): Add router with build-in function to decide the next branch to build an Agent, which is `Tools` then return to `Assistant` or `END`.
 + [Agent Memory](./agent-memory.ipynb): Apply the Memory and the Thread to the Agent.
-+ [Studio](./studio): Run LangGraph app in developer mode with LangGraph Studio. 
++ [Deployment](./deployment.ipynb) & [Studio](./studio): Skipped. We don't want to use the LangSmith.
