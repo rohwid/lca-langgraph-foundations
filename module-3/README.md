@@ -8,4 +8,4 @@
   - **Browsing History**: Get all the message history.
   - **Replaying**: Get the specific message from a thread or the message in a thread that assumed as the check point then re-run the selected message and run it.
   - **Forking**: Get the specific message from a thread or the message in a thread that assumed as the check point then edit the selected message and run it.
-+ [Studio](./studio): Run LangGraph app in developer mode with LangGraph Studio.
++ [Studio](./studio): Runs the [Streaming Interruption](./streaming-interruption.ipynb) and [Time Travel](./time-travel.ipynb) but not in notebook and traced with LangSmith.
