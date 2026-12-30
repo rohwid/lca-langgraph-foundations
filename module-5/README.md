@@ -15,3 +15,5 @@
   - Use a custom class named `Spy` to get the executed tools then extract the tool info with `extract_tool_info` to collect the data inside tools execution.
   - Manage the procedural memory.
   - Allows the user to update their preferences (profile and instruction) for creating ToDo items.
++ [Studio](./studio): Runs [Memory Store](./memory_store.ipynb), [Memory Schema Profile](./memory_schema_profile.ipynb), [Memory Schema Collection](./memory_schema_collection.ipynb), and [Memory Agent](./memory_agent.ipynb) in LangGraph Studio (traced with LangSmith).
+  - Unlike the notebooks, the `studio/` graphs compile without `MemorySaver` or `InMemoryStore` because the LangGraph API server manages persistence automatically and injects its own checkpointer and `BaseStore` at runtime (stored in `.langgraph_api/` locally or Postgres in deployment).
