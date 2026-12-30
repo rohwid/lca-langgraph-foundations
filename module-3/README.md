@@ -5,7 +5,7 @@
 + [Edit State Human Feedback](./edit-state-human-feedback.ipynb): Set the breakpoint to interrupt the stream with `__interrupt_before` and updating the state then continue the message stream. This will be use as part of the ReAct agent for gathering more requirements from the user.
 + [Dynamic Breakpoints](./dynamic-breakpoints.ipynb): Set **the breakpoint terms** in the state function to interrupt the running state and match the breakpoint condition before interruption (dynamic breakpoints).
 + [Time Travel](./time-travel.ipynb): Here are the explanation for managing the previous chatbot state messages.
-  - **Browsing History**: Get all the message history.
-  - **Replaying**: Get the specific message from a thread or the message in a thread that assumed as the check point then re-run the selected message and run it.
-  - **Forking**: Get the specific message from a thread or the message in a thread that assumed as the check point then edit the selected message and run it.
-+ [Studio](./studio): Runs the [Streaming Interruption](./streaming-interruption.ipynb) and [Time Travel](./time-travel.ipynb) but not in notebook and traced with LangSmith.
+  - **Browsing History**: Get the message history.
+  - **Replaying**: Get the specific message from a thread or the message in a thread that assumed as the check point then re-run the selected message. It's more like the reload or retry chat in the LLM chat based app.
+  - **Forking**: Get the specific message from a thread or the message in a thread that assumed as the check point then edit the selected message and run it. It's more like edit the message in the LLM chat based app.
++ [Studio](./studio): Runs the [Streaming Interruption](./streaming-interruption.ipynb) and the [Time Travel](./time-travel.ipynb) but not in the notebook and traced with the LangSmith.

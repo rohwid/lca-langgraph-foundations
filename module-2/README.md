@@ -14,4 +14,4 @@
   - Trim the message with specific amount of token.
 + [Chatbot Summarization](./chatbot-summarization.ipynb): Apply the memory to the chatbot and summarize the message when the number of message meet the filter requirements.
 + [Chatbot External Memory](./chatbot-external-memory.ipynb): Same with the [chatbot-summarization](./chatbot-summarization.ipynb) but use external database as memory.
-+ [Studio](./studio): Runs the [Chatbot Summarization](./chatbot-summarization.ipynb) but not in notebook and traced with LangSmith.
++ [Studio](./studio): Runs the [Chatbot Summarization](./chatbot-summarization.ipynb) but not in the notebook and traced with the LangSmith.
