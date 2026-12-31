@@ -7,6 +7,16 @@ This is a growing set of modules focused on foundational concepts within the Lan
 Module 0 is basic setup and Modules 1 - 5 focus on building in LangGraph, progressively adding more advanced themes.  Module 6 addresses deploying your agents. 
 In each module folder, you'll see a set of notebooks. A link to the LangChain Academy lesson is at the top of each notebook to guide you through the topic. Each module also has a `studio` subdirectory, with a set of relevant graphs that we will explore using the LangGraph API and Studio.
 
+## Modules Overview
+
+- **[Module 0: Setup & Basics](./module-0/basics.ipynb)** - Verify your environment and API keys, and test basic LangChain chat models (`ChatOpenAI`) and web search (`TavilySearch`).
+- **[Module 1: Foundations](./module-1/README.md)** - Core LangGraph building blocks: state, nodes, edges, LLM chains (`MessagesState` and `add_messages`), conditional routers, tool-calling agents, and short-term thread memory (`MemorySaver`).
+- **[Module 2: State & Memory](./module-2/README.md)** - State schemas (`TypedDict`, `dataclass`, Pydantic), reducers (`operator.add`, custom reducers, `RemoveMessage`), multiple input/output schemas, message trimming/filtering, conversation summarization, external SQLite memory (`SqliteSaver`), plus an extra comparison notebook ([`state-reducers-schemas.ipynb`](./module-2/state-reducers-schemas.ipynb)).
+- **[Module 3: UX & Human-in-the-Loop](./module-3/README.md)** - Streaming graph outputs, static breakpoints (`interrupt_before`), editing state with human feedback, dynamic breakpoints (`interrupt`), and time travel (browsing history, replaying, and forking checkpoints).
+- **[Module 4: Building Your Assistant](./module-4/README.md)** - Multi-step orchestration patterns: parallel node execution, sub-graphs, map-reduce with `Send`, and combining them into a multi-analyst Research Assistant.
+- **[Module 5: Long-Term Memory](./module-5/README.md)** - Cross-thread memory with `BaseStore` (`InMemoryStore`), structured profile and collection updates using Trustcall, procedural instructions, and building the `task_mAIstro` ToDo memory agent.
+- **[Module 6: Deployment](./module-6/README.md)** - Packaging and deploying `task_mAIstro` with Docker and `uv`, interacting remotely via the LangGraph SDK (background/streaming runs, thread management, cross-thread store), handling double-texting (reject, enqueue, interrupt, rollback), and creating Assistants per task category.
+
 ## Setup
 
 ### Python version
