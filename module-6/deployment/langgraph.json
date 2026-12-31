@@ -1,10 +1,12 @@
 {
-    "dockerfile_lines": [],
-    "graphs": {
-      "task_maistro": "./task_maistro.py:graph"
-    },
-    "python_version": "3.12",
-    "dependencies": [
-      "."
-    ]
+  "dockerfile_lines": [],
+  "graphs": {
+    "task_maistro": "./task_maistro.py:graph"
+  },
+  "image_distro": "wolfi",
+  "python_version": "3.12",
+  "source": {
+    "kind": "uv",
+    "root": "."
   }
+}
